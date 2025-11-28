@@ -1,0 +1,353 @@
+{
+  "posting_summary": {
+    "total_posting_attempts": 1,
+    "successful_posts_count": 1,
+    "failed_posts_count": 0,
+    "media_uploaded": 3,
+    "caption_added": false,
+    "location_tagged": true,
+    "music_added": false,
+    "total_posting_time": 509.813479,
+    "posting_error_details": [],
+    "posting_exceptions": [],
+    "screenshots": [],
+    "detailed_logs": [
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "create_device_object_and_start_app",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "type": "device_connected_successfully",
+        "device": "NMNA1D0380",
+        "datetime": "2025-09-22 10:44:24.430218+00:00",
+        "screenshot": false
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "switch_account",
+        "type": "clicked_profile_tab",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/6939470a-9df4-476f-a65a-1e796b27d386.jpg",
+        "datetime": "2025-09-22 10:44:43.023106+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "switch_account",
+        "type": "already_on_desired_account",
+        "username": "camarena.kissus",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/90e89015-e574-48e3-9336-5f3c676214d6.jpg",
+        "datetime": "2025-09-22 10:44:56.287552+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "clear_posting_folder",
+        "type": "cleared_posting_folder",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/38f36aa3-7504-47ba-ac53-6540b435f9e4.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:45:00.202621+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "push_files_to_posting_folder",
+        "type": "pushed_file_to_posting_folder",
+        "file_name": "0.jpg",
+        "datetime": "2025-09-22 10:45:03.872342+00:00",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "screenshot": false
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "push_files_to_posting_folder",
+        "type": "pushed_file_to_posting_folder",
+        "file_name": "1.jpg",
+        "datetime": "2025-09-22 10:45:12.870806+00:00",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "screenshot": false
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "push_files_to_posting_folder",
+        "type": "pushed_file_to_posting_folder",
+        "file_name": "2.jpg",
+        "datetime": "2025-09-22 10:45:21.913043+00:00",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "screenshot": false
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "ensure_page_is_new_post_page",
+        "type": "not_found_camera_button",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/9c2219cb-f6be-436a-bdb8-e1bffd3b6789.jpg",
+        "datetime": "2025-09-22 10:45:48.139703+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "ensure_page_is_new_post_page",
+        "type": "found_camera_button",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/04ff2cc4-469a-4ed7-8da3-88f11c491149.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:46:10.322310+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "ensure_page_is_new_post_page",
+        "type": "clicked_camera_button",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/26f98f0c-06b1-427b-80bf-4c9c2602814e.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:46:14.212903+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "ensure_page_is_new_post_page",
+        "type": "current_page_is_new_post_page",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/f7d597d0-d129-4268-8922-a1ca652000f0.jpg",
+        "datetime": "2025-09-22 10:46:47.462413+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "ensure_page_is_new_post_page",
+        "type": "located_select_media_page",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/733decdd-8b71-4e9d-9a6b-277377818f16.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:47:04.845336+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "opened_gallery",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/cc488de6-a19d-42c6-87f8-ecb21f78a9e8.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:47:10.768032+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_darrxscale_album",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/ab99c0b9-f35a-403b-b33d-e8d378162fcf.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:47:31.778062+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_select_multiple_photos",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/e85a5d38-f7e0-4518-bc3a-fce72c67be69.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:47:38.139908+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "fetched_media_grid_of_album_photos",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/d875b9ce-a327-4e56-9d7d-e04779fa5d40.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:47:44.534658+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "selected_photo_from_media_grid",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/4842ff55-a36b-4baf-a17f-c6c585ee3dd5.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:47:53.374878+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "selected_photo_from_media_grid",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/2cbe0930-7acc-4760-92a1-1fecedb5c4ee.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:47:58.650595+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "selected_photo_from_media_grid",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/ace9edbb-d008-4fa8-a0ea-2462ada3a123.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:48:03.457072+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_next_button_from_media_picker",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/a01203b7-c7d2-4f5c-a7e6-974a1185fb8f.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:48:22.236812+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_next_button_from_filter_picker",
+        "screenshot": false,
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:50:26.825674+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "no_caption_provided",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/8b29b8d6-1cda-44cf-a07b-7f2059a8b280.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:51:08.971383+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_ok_button",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/4aeb1d7f-bdba-4ae3-ac12-fc2c9d0ece20.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:51:13.459226+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_add_location_option",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/6b710322-dc4f-4ab4-81cc-c6b94efb38cc.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:51:17.729044+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "entered_location_input",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/92b4f9e3-56a3-402e-94b4-ed35623e5ad6.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:51:29.952025+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_first_suggestion",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/1dbab5a0-5a3e-4fae-8470-35806b96b6b3.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:51:35.469526+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_add_music_button",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/bd7a62d7-f805-48af-b479-5e0ce468f890.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:51:39.026002+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "found_music_input",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/a10e91ae-0660-4190-b467-90328dd679fd.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:52:02.056605+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "went_back_from_music_selection",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/70a0f56c-fdf2-4ceb-8497-8e81e0ca351d.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:52:07.398717+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "went_back_from_music_page",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/9c798d70-50ad-4916-b90e-30d4e50a3897.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:52:10.573434+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "went_back_from_new_post_page",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/dc160c14-5319-4f69-9997-6ef7bd7ea485.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:52:22.220743+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "clicked_share_button",
+        "screenshot": "http://208.109.246.14:8080/media\\screenshots/91cd629c-4c2f-41e8-a4a7-ae782252bfe9.jpg",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:52:27.628637+00:00"
+      },
+      {
+        "Unnamed: 0": 0,
+        "service": "instagram",
+        "end_point": "run_bot",
+        "data_point": "make_post",
+        "type": "made_feed_post",
+        "task": "cc523176-31ad-11f0-92b6-047c1611323a",
+        "datetime": "2025-09-22 10:52:54.243697+00:00",
+        "screenshot": false
+      }
+    ],
+    "final_outcome": "Post successfully created."
+  }
+}

@@ -1,0 +1,87 @@
+
+from services.reports_manager.manager import Manager
+
+from services.datahouse.end_points import EndPoints
+
+class DataHouse():
+    def __init__(self):
+        super().__init__()
+
+     
+        self.end_point = "user_info"
+        self.data_point = ""
+        self.task = {}
+        self.reporter=Manager()
+      
+    
+    
+    def serve_user_query(self,**query):
+        # self.output.write('Serving User Query Now')
+        self.crawl_attempts += 1
+        
+        if not query.get('retrieve'):   
+            if self.crawl_attempts > self.max_crawl_attempts:
+                print(
+                    "Max Crawl Attempts Exceeded. Stopping and Saving report. Updating the task manager register."
+                )
+                return
+        e = self.end_point_handler
+        e.end_point = self.end_point
+        e.data_point = self.data_point
+        e.storage_sense = self.storage_sense
+        self.end_point_handler.proxies=self.use_proxies
+        if query.get('retrieve'):
+            
+            query.update({'retrieve':True})
+            #update query              
+              ##if file is not empty, and user has specified to scrape, start crawling
+            if query.get("scrape"):
+                
+                _=query.copy()
+                _.update({'retrieve':False})
+                self.crawl(**_)
+                query.pop('scrape')
+                return self.serve_user_query(**query)
+            else:
+                
+                status, resp = e.get_required_data_point(**query)
+                print(type(resp))
+                if status == "success":  ##if file is empty
+                    if type(resp) == list:   #if response is dict, i.e. some additonal request keys has been passed from end -point, update 
+                        
+                        #query["retrieve"] = False
+                        query.update({'retrieve':False,'items':False})
+                        #th=threading.Thread(self.crawl(**query))
+                        #th.start()
+                        return status,resp
+                    
+                
+        else:
+           
+            self.crawl(**query)
+            #query.pop('scrape',)
+            return self.serve_user_query(**query)
+
+    def run_bot(self, task):
+        
+       
+        e=EndPoints()
+        resp=e.get_required_data_point(**task)
+        print(f"here is the response: {resp}")
+
+       
+
+#"block_name":"users"     
+import uuid
+task={'service':'datahouse',
+                            'ref_id':3,
+                           'end_point':"update",
+                         'data_point':'send_update_to_client_latest',
+                         'add_data':{'data_source':[{'type':'task','identifier':'ec188f0e-84ba-11f0-9174-a3aee9667914'}],
+                                                      #{'type':'task','identifier':'1cc63421-d66d-11ef-924e-047c1611323a',"block_name":"logs"}],
+                           "client_id": "central-v1", "datahouse_url": "http://208.109.241.136/", },'uuid':"ec188f0e-84ba-11f0-9174-a3aee9667914",}                            #                                             }# }
+
+
+e=EndPoints()
+#e.update().send_update_to_client_latest(**task)
+

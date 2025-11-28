@@ -1,0 +1,72 @@
+[
+    {
+        "domain": ".rumble.com",
+        "expiry": 1796648729,
+        "httpOnly": false,
+        "name": "_ga_PRRJGSG9MK",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "GS2.1.s1762086051$o1$g1$t1762088729$j57$l0$h0"
+    },
+    {
+        "domain": ".rumble.com",
+        "expiry": 1769864726,
+        "httpOnly": false,
+        "name": "_gcl_au",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "1.1.353337301.1762088727"
+    },
+    {
+        "domain": ".rumble.com",
+        "expiry": 1796648726,
+        "httpOnly": true,
+        "name": "a_s",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "MXXE1U3X45k2a0V1OiidE"
+    },
+    {
+        "domain": ".rumble.com",
+        "expiry": 1762092328,
+        "httpOnly": true,
+        "name": "RNSC",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "223.123.23.32"
+    },
+    {
+        "domain": ".rumble.com",
+        "expiry": 1764680726,
+        "httpOnly": true,
+        "name": "u_s",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": true,
+        "value": "_bWELREbsPnjqOwvMfvo"
+    },
+    {
+        "domain": ".rumble.com",
+        "expiry": 1762089958,
+        "httpOnly": true,
+        "name": "__cf_bm",
+        "path": "/",
+        "sameSite": "None",
+        "secure": true,
+        "value": "mr04CaxTxJ_iyQ59MCz0f6DQt5g8JYgO2gqgLUxvCmA-1762088158-1.0.1.1-ZlXWKrajk8edhmbmHRITJSMQy2REmaivvUEkvRX_qUJEBMdpDb06EjFrVsvrg1V2B2tGkF3P_PLAKkvIhmcLFD_ah3qOYTJp1.zBFha1Lgg"
+    },
+    {
+        "domain": ".rumble.com",
+        "expiry": 1796648575,
+        "httpOnly": false,
+        "name": "_ga",
+        "path": "/",
+        "sameSite": "Lax",
+        "secure": false,
+        "value": "GA1.1.119841093.1762086051"
+    }
+]
